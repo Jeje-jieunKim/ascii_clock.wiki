@@ -1,4 +1,4 @@
-* [Home](https://github.com/ji24601/ascii_clock)
+* [Home](https://github.com/ji24601/ascii_clock/wiki)
 * [project](https://github.com/ji24601/ascii_clock/wiki/Project)
 
   * [Server](https://github.com/ji24601/ascii_clock)
