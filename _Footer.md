@@ -1,7 +1,6 @@
 # 목록
-[* Project](www.google.com)
 
-  * Server 
+  * [Server](https://github.com/ji24601/ascii_clock)rver 
 
   * Client 
 
