@@ -10,4 +10,4 @@
 
  * 저자 또는 저작권자는 소프트웨어에 관해서 아무런 책임이 없음.
 
-   ![MIT](https://img1.daumcdn.net/thumb/R720x0.q80/?scode=mtistory&fname=http%3A%2F%2Fcfile5.uf.tistory.com%2Fimage%2F2673964D588D81FE0CDA19)
+  ![MIT](https://img1.daumcdn.net/thumb/R720x0.q80/?scode=mtistory&fname=http%3A%2F%2Fcfile5.uf.tistory.com%2Fimage%2F2673964D588D81FE0CDA19)
