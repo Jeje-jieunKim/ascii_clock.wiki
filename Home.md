@@ -1,9 +1,9 @@
-## 프로젝트 구성원
+## Collaborator
 * JiEun Kim
 * JunSick Bang
 * Byeongjun Kang
 
-## 사용한 언어
+## Language
 * python
 * html
 
