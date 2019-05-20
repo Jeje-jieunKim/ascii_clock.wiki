@@ -7,9 +7,6 @@
 * python
 * html
 
-## Term
-* 2019.05.20 ~ 2019.06.03
-
 ## Contents
 * [project](https://github.com/ji24601/ascii_clock/wiki/Project)
 
