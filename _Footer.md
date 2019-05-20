@@ -3,10 +3,10 @@
 
   * [Server](https://github.com/ji24601/ascii_clock)
 
-  * Client 
+  * [Client](https://github.com/ji24601/ascii_clock) 
 
 * License
 
-  * MITLicense
+  * [MIT](https://github.com/ji24601/ascii_clock)
 
-  * Apache
+  * [Apach](https://github.com/ji24601/ascii_clock)
