@@ -1,4 +1,3 @@
 ## 목록
-* Project
-* *   
+* Project * server  
 * License
