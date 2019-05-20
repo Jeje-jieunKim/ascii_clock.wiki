@@ -6,3 +6,7 @@
   * Client 
 
 * License
+
+  * MITLicense
+
+  * Apache
