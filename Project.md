@@ -7,8 +7,8 @@
 
 ## Server
 * 웹 서버에 파일 저장 및 다운로드
-* [[자세히]](https://github.com/ji24601/ascii_clock)
+* [[More]](https://github.com/ji24601/ascii_clock)
 
 ## Client
 * 시계와 캘린더, 메모 기능을 제공하고 사진이나 메모를 전송하는 역할
-* [[자세히]](https://github.com/ji24601/ascii_clock)
+* [[More]](https://github.com/ji24601/ascii_clock)
