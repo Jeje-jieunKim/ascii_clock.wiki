@@ -1,11 +1,11 @@
 # 목록
-* project
+* [project](https://github.com/ji24601/ascii_clock)
 
   * [Server](https://github.com/ji24601/ascii_clock)
 
   * [Client](https://github.com/ji24601/ascii_clock) 
 
-* License
+* [License](https://github.com/ji24601/ascii_clock)
 
   * [MIT](https://github.com/ji24601/ascii_clock)
 
