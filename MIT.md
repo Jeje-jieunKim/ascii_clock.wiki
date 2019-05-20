@@ -7,7 +7,7 @@
 
 ### MIT 허가서
 ![MIT](https://wogns3623.github.io/icon/%EB%9D%BC%EC%9D%B4%EC%84%A0%EC%8A%A4.PNG)
-![MIT](https://image.slidesharecdn.com/20170112d2campusfest-170113081130/95/sw-7-638.jpg?cb=1484295122)
+![MIT](https://img1.daumcdn.net/thumb/R720x0.q80/?scode=mtistory&fname=http%3A%2F%2Fcfile5.uf.tistory.com%2Fimage%2F2673964D588D81FE0CDA19)
  * 소프트웨어를 누구라도 무상으로 제한없이 취급해도 되지만 저작권 표시 및 이 허가 표시를 소프트웨어의 모든 복제물 또는 중요한 부분에 기재해야 함.
 
  * 저자 또는 저작권자는 소프트웨어에 관해서 아무런 책임이 없음.
