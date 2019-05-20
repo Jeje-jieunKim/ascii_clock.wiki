@@ -1,5 +1,5 @@
 # 목록
 * Project
-* * Server 
-* * Client 
+  * Server 
+  * Client 
 * License
