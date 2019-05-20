@@ -1,5 +1,5 @@
 ## License
 
-* MIT
+* [MIT](https://github.com/ji24601/ascii_clock)
 
-* Aphache 
+* [Apache](https://github.com/ji24601/ascii_clock)
