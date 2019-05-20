@@ -1,12 +1,3 @@
-## Collaborator
-* JiEun Kim
-* JunSick Bang
-* Byeongjun Kang
-
-## Language
-* python
-* html
-
 ## Contents
 * [project](https://github.com/ji24601/ascii_clock/wiki/Project)
 
