@@ -6,7 +6,7 @@
 ***
 
 ### MIT 허가서
-![](https://www.google.com/url?sa=i&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwjB2IG5rKniAhUsIqYKHU-lC3IQjB16BAgBEAQ&url=https%3A%2F%2Fwogns3623.github.io%2Fintro3.html&psig=AOvVaw0HkwrsgDI2ezu5ym4UEqFT&ust=1558415529036759)
+![MIT](https://www.google.com/url?sa=i&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwjB2IG5rKniAhUsIqYKHU-lC3IQjB16BAgBEAQ&url=https%3A%2F%2Fwogns3623.github.io%2Fintro3.html&psig=AOvVaw0HkwrsgDI2ezu5ym4UEqFT&ust=1558415529036759)
  * 소프트웨어를 누구라도 무상으로 제한없이 취급해도 되지만 저작권 표시 및 이 허가 표시를 소프트웨어의 모든 복제물 또는 중요한 부분에 기재해야 함.
 
  * 저자 또는 저작권자는 소프트웨어에 관해서 아무런 책임이 없음.
