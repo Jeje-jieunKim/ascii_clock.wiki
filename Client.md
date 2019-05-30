@@ -16,3 +16,7 @@
    *  프로그램과 동기화
 ### 7. 로그인
 ### 8. esc키
+
+***
+### Import:
+bs4, urllib, html5lib, keyboard, colorama 
