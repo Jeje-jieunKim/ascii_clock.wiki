@@ -1,4 +1,4 @@
-## Client
+# Client
 ### 1. 시계 크기 증가
 ### 2. UI 변경
    *  캘린더 추가
@@ -18,5 +18,5 @@
 ### 8. esc키
 
 ***
-### Install
+## Install
    * bs4, urllib, html5lib, keyboard, colorama 
