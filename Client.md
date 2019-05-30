@@ -18,5 +18,5 @@
 ### 8. esc키
 
 ***
-## pip Install
+## Import
    * bs4, urllib, html5lib, keyboard, colorama 
