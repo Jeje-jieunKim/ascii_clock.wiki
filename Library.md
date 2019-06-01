@@ -4,4 +4,8 @@ time https://docs.python.org/ko/3/library/time.html
 math https://docs.python.org/ko/3/library/math.html
 datetime https://docs.python.org/ko/3/library/datetime.html
 colorama https://pypi.org/project/colorama/
-keyboardhttps://pypi.org/project/keyboard/
+keyboard https://pypi.org/project/keyboard/
+
+html5lib https://pypi.org/project/html5lib/
+urllib https://docs.python.org/3/library/urllib.html
+bs4 https://www.crummy.com/software/BeautifulSoup/bs4/doc/
