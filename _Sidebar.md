@@ -1,5 +1,5 @@
-## [Home](https://github.com/ji24601/ascii_clock/wiki/Home)
 ## Contents
+* [Home](https://github.com/ji24601/ascii_clock/wiki/Home)
 * [project](https://github.com/ji24601/ascii_clock/wiki/Project)
 
   * [Application](https://github.com/ji24601/ascii_clock/wiki/Application) 
