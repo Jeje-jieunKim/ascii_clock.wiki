@@ -16,4 +16,3 @@
 
 ## Language
 * python
-* html
